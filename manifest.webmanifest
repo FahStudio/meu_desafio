@@ -1,0 +1,24 @@
+{
+  "name": "Meu Desafio de Economia",
+  "short_name": "Meu Desafio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F1F5F9",
+  "theme_color": "#203C59",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "lang": "pt-BR",
+  "description": "Pequenos depósitos. Grandes conquistas."
+}
